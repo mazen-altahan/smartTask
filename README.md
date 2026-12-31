@@ -2,6 +2,8 @@
 
 A task manager that runs entirely in the browser. A course project for Web Design at Al Yamamah University.
 
+**[Open the live demo](https://mazen-altahan.github.io/smartTask/)**
+
 ![SmartTask dashboard with sample tasks](screenshot.png)
 
 ## What it does
@@ -18,7 +20,7 @@ One HTML file with plain CSS and JavaScript, no frameworks. Tasks are saved in t
 
 ## Try it
 
-Download `index.html` and open it in your browser. The sign-in screen is a demo that stays on your device, so don't use a real password.
+Use the live demo, or download `index.html` and open it in your browser. The sign-in screen is a demo that stays on your device, so don't use a real password.
 
 <details>
 <summary>العربية</summary>
